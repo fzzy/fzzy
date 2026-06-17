@@ -1,3 +1,3 @@
 <p align="center"><sub>
-Claimed by<strong> @dqev </strong>
+Claimed by <strong><a href="https://github.com/dqev">@dqev</a></strong>
 </sub></p>
